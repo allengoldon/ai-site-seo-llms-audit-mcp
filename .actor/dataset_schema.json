@@ -1,0 +1,88 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "AI Site Readiness & Technical SEO Scorecard",
+      "transformation": {
+        "fields": [
+          "hostname",
+          "overall_score",
+          "grade",
+          "ai_readiness_score",
+          "technical_seo_score",
+          "security_tls_score",
+          "llms_txt_present",
+          "sitemap_present",
+          "tls_valid",
+          "tls_days_remaining",
+          "security_headers_present",
+          "ai_crawler_summary",
+          "detected_tech_names",
+          "final_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "hostname": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "overall_score": {
+            "label": "Score",
+            "format": "number"
+          },
+          "grade": {
+            "label": "Grade",
+            "format": "text"
+          },
+          "ai_readiness_score": {
+            "label": "AI Ready",
+            "format": "number"
+          },
+          "technical_seo_score": {
+            "label": "Tech SEO",
+            "format": "number"
+          },
+          "security_tls_score": {
+            "label": "Security/TLS",
+            "format": "number"
+          },
+          "llms_txt_present": {
+            "label": "llms.txt",
+            "format": "boolean"
+          },
+          "sitemap_present": {
+            "label": "Sitemap",
+            "format": "boolean"
+          },
+          "tls_valid": {
+            "label": "TLS Valid",
+            "format": "boolean"
+          },
+          "tls_days_remaining": {
+            "label": "TLS Days Left",
+            "format": "number"
+          },
+          "security_headers_present": {
+            "label": "Sec Headers",
+            "format": "number"
+          },
+          "ai_crawler_summary": {
+            "label": "AI Crawlers",
+            "format": "text"
+          },
+          "detected_tech_names": {
+            "label": "Tech Stack",
+            "format": "array"
+          },
+          "final_url": {
+            "label": "Audited URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

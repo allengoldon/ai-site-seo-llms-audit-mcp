@@ -1,0 +1,71 @@
+{
+  "title": "AI Site Readiness & Technical SEO Auditor Input",
+  "description": "Provide one or more public domains or URLs to audit for llms.txt AI readiness, AI crawler policies, Technical SEO, XML sitemaps, TLS certificates, security headers, and tech stack fingerprints.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Public URLs or Domains",
+      "type": "array",
+      "description": "List of public websites or domains to audit (bare domains default to https://). Private/internal IPs and localhost are blocked by SSRF protection.",
+      "editor": "stringList",
+      "default": [
+        "https://modelcontextprotocol.io"
+      ],
+      "prefill": [
+        "https://modelcontextprotocol.io"
+      ]
+    },
+    "url": {
+      "title": "Single Target URL (Optional)",
+      "type": "string",
+      "description": "Optional single public domain or URL (merged with 'urls' if both are provided).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "includeDeepProbes": {
+      "title": "Include Deep Probes (llms-full.txt & Child Sitemaps)",
+      "type": "boolean",
+      "description": "When enabled, probes /llms-full.txt and resolves child sitemaps if the primary sitemap is a <sitemapindex>.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "maxChildSitemaps": {
+      "title": "Max Child Sitemaps to Probe",
+      "type": "integer",
+      "description": "Upper limit on child sitemaps inspected when a sitemapindex is encountered.",
+      "editor": "number",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "maxSites": {
+      "title": "Max Sites Per Run",
+      "type": "integer",
+      "description": "Maximum number of public sites to audit in a single run.",
+      "editor": "number",
+      "default": 10,
+      "prefill": 10,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "timeoutSeconds": {
+      "title": "Request Timeout (Seconds)",
+      "type": "integer",
+      "description": "Timeout per HTTP/TLS request in seconds (3-60).",
+      "editor": "number",
+      "default": 15,
+      "minimum": 3,
+      "maximum": 60
+    },
+    "maxBudgetCents": {
+      "title": "Optional Budget Cap (USD Cents)",
+      "type": "integer",
+      "description": "Optional soft PPE spending cap in US cents (e.g., 25 = $0.25). Leave at 0 to inherit Apify platform spending limits.",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    }
+  },
+  "required": []
+}

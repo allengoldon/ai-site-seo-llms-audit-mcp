@@ -1,0 +1,22 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Site Readiness & Technical SEO Audit Output",
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Audit Summary (JSON)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "report": {
+      "type": "string",
+      "title": "Executive Audit Report (Markdown)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/AUDIT_REPORT.md"
+    },
+    "sites": {
+      "type": "string",
+      "title": "Audited Sites Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

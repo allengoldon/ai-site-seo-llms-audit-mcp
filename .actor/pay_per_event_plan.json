@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "currency": "USD",
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor Run Start",
+      "description": "Charged once when an AI Site Readiness & Technical SEO audit run initializes.",
+      "priceUsd": 0.005,
+      "priceMicroUsd": 5000
+    },
+    {
+      "eventName": "site-audit-completed",
+      "title": "Public Site Audit Completed",
+      "description": "Charged per public website audited (homepage HTML/SEO/JSON-LD, tech stack, TLS certificate, security headers, robots.txt, llms.txt, and primary sitemap).",
+      "priceUsd": 0.015,
+      "priceMicroUsd": 15000
+    },
+    {
+      "eventName": "deep-probe-checked",
+      "title": "Deep AI & Sitemap Sub-Index Probe",
+      "description": "Charged per site when deep inspection (/llms-full.txt and child sitemap resolution) is executed.",
+      "priceUsd": 0.005,
+      "priceMicroUsd": 5000
+    }
+  ]
+}
