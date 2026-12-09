@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-site-seo-llms-audit-mcp"
+version = "0.1.0"
+description = "Zero-browser AI Site Readiness (llms.txt), Technical SEO, XML Sitemap, TLS & Security Headers Auditor CLI and JSON-RPC 2.0 MCP server."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "DevPulse Labs"}]
+keywords = ["mcp", "model-context-protocol", "llms-txt", "seo", "geo", "tls", "apify"]
+dependencies = []
+
+[project.optional-dependencies]
+apify = ["apify>=2.0.0,<5.0.0"]
+
+[project.urls]
+Homepage = "https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp"
+Repository = "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp"
+
+[project.scripts]
+ai-site-seo-llms-audit-mcp = "src.main:main"
+ai-site-seo-llms-audit-mcp-server = "src.mcp_server:run_mcp_stdio"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
