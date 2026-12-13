@@ -13,5 +13,14 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "seoTitle": "llms.txt AI Readiness, SEO & TLS Auditor MCP",
+  "seoDescription": "Zero-config website auditor MCP checking llms.txt, AI crawler robots.txt rules, XML sitemaps, JSON-LD, TLS expiry, security headers, and tech stack.",
+  "categories": [
+    "MCP_SERVER",
+    "SEO_TOOLS",
+    "AI",
+    "DEVELOPER_TOOLS"
+  ],
+  "readme": "../README.md"
 }
