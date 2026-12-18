@@ -1,5 +1,7 @@
 # AI Site Readiness (`llms.txt`), Technical SEO, Tech Stack, Sitemap & TLS Auditor MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-allengoldon-ai-site-seo-llms-audit-mcp-9c512325/badge.svg)](https://www.tensorblock.co/mcp/servers/github-allengoldon-ai-site-seo-llms-audit-mcp-9c512325)
+
 **Quick Try (Zero-Clone):** `uvx --from git+https://github.com/allengoldon/ai-site-seo-llms-audit-mcp ai-site-seo-llms-audit-mcp --url modelcontextprotocol.io` *(add `--mcp` for stdio MCP, or `pip install git+https://github.com/allengoldon/ai-site-seo-llms-audit-mcp`)*
 
 Audit any public website or domain for **AI-Readiness (`llms.txt` / `llms-full.txt` & AI crawler policies)**, **Technical SEO** (meta tags, OpenGraph, Twitter Cards, canonical, JSON-LD), **XML Sitemaps** (including `.xml.gz` & `<sitemapindex>`), **TLS Certificate Validity**, **HTTP Security Headers**, and **Technology Stack Fingerprints** — in a single zero-browser Apify Actor, standalone CLI, or **Model Context Protocol (MCP)** stdio server.
