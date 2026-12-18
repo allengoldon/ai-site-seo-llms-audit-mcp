@@ -1,8 +1,12 @@
 # AI Site Readiness (`llms.txt`), Technical SEO, Tech Stack, Sitemap & TLS Auditor MCP
 
-**Quick Try (Zero-Clone):** `uvx --from git+https://github.com/allengoldon/ai-site-seo-llms-audit-mcp ai-site-seo-llms-audit-mcp --url modelcontextprotocol.io` *(add `--mcp` for stdio MCP, or `pip install git+https://github.com/allengoldon/ai-site-seo-llms-audit-mcp`)*
-
 Audit any public website or domain for **AI-Readiness (`llms.txt` / `llms-full.txt` & AI crawler policies)**, **Technical SEO** (meta tags, OpenGraph, Twitter Cards, canonical, JSON-LD), **XML Sitemaps** (including `.xml.gz` & `<sitemapindex>`), **TLS Certificate Validity**, **HTTP Security Headers**, and **Technology Stack Fingerprints** — in a single zero-browser Apify Actor, standalone CLI, or **Model Context Protocol (MCP)** stdio server.
+
+> **Run 24×7 Hosted or Upgrade Your Workflow:**
+> - **Run Hosted on Apify Store / Cloud MCP:** [Apify Store (`devpulse_labs/ai-site-seo-llms-audit-mcp`)](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp) · [One-Click Hosted MCP (`mcp.apify.com`)](https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp) · [GitHub Source](https://github.com/allengoldon/ai-site-seo-llms-audit-mcp)
+> - **Deliver Client-Ready White-Label AI Search (`llms.txt`) & GEO Audit PDFs?** → [**AI Search GEO/SEO Agency Delivery Kit ($29 Solo / $59 Agency)**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) · [**Live White-Label Agency Report Preview (`Cmd/Ctrl+P` → PDF)**](https://allengoldon.github.io/previews/ai-geo-agency-audit-report.html)
+> - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
+> - **Enforce Automated GitHub CI/CD PR Blocking Gates:** → [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate) · [Free GEO & `llms.txt` Studio](https://allengoldon.github.io/llms-txt-geo-tools/)
 
 Built with 100% Python standard library networking (no Playwright, no headless browser bloat, no anti-bot bypass) for ultra-low memory usage and fast batch execution.
 
@@ -128,15 +132,3 @@ Example MCP client configuration (Claude Desktop / Cursor / Windsurf):
 ```bash
 python3 -B -m unittest discover -s tests -v
 ```
-
----
-
-## Hosted Cloud MCP & Companion DevPulse Labs Tools
-
-- **Run Hosted on Apify Store:** [Apify Actor (`devpulse_labs/ai-site-seo-llms-audit-mcp`)](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp) — Pay-Per-Event pricing with a free tier.
-- **One-Click Hosted MCP Endpoint:** [`https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp`](https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp) *(connect Claude Desktop, Cursor, or Windsurf using your Apify API token via `@apify/actors-mcp-server`).*
-- **Build Your Own Hardened MCP Servers:** [**MCP Server & AI Agent Guardrail Production Starter Kit (`$29` Starter / `$49` Pro)**](https://havsoul.gumroad.com/l/mcp-production-starter-kit) — 5 Python stdlib & TypeScript ESM `stdio` + Streamable HTTP templates with SSRF DNS-pinning, token-bucket rate limiting, prompt-injection quarantine, and micro-USD budget circuit breakers.
-- **Clip Web Tables & Technical Docs Offline:** [**Web Table & Docs Clipper Pro (`$19` Personal / `$49` Team)**](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro) — 100% client-side Chrome extension (`connect-src 'none'`) exporting HTML tables (`colspan`/`rowspan`) & docs to GFM Markdown, deduplicated JSON, and Excel-safe UTF-8 CSV.
-- **Audit Websites for AI Search (GEO/SEO):** [**AI Search GEO/SEO Agency Delivery Kit (`$29` Solo / `$59` Agency)**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) + free browser [**DevPulse GEO Tools (`llms.txt`, 14 AI Bots `robots.txt` & JSON-LD)**](https://allengoldon.github.io/llms-txt-geo-tools/).
-- **Save 60%+ With the Flagship Bundle:** [**DevPulse All-Access Bundle (`$99` Solo / `$149` Agency Unlimited)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) **(`LIVE!`)** — flagship B2B engineering kits + Unified Audit Runner + All-18 Live Apify MCP Enterprise Bridge.
-- **Full Ecosystem Hub:** Explore all 24 MCP servers (18 live on Apify), 13 live Gumroad packs, 16 zero-upload browser suites, 2 live Chrome Web Store extensions, and 1 GitHub Action at [github.com/allengoldon](https://github.com/allengoldon).
