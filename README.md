@@ -7,6 +7,7 @@ Audit any public website or domain for **AI-Readiness (`llms.txt` / `llms-full.t
 > - **Deliver Client-Ready White-Label AI Search (`llms.txt`) & GEO Audit PDFs?** → [**AI Search GEO/SEO Agency Delivery Kit ($29 Solo / $59 Agency)**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) · [**Live White-Label Agency Report Preview (`Cmd/Ctrl+P` → PDF)**](https://allengoldon.github.io/previews/ai-geo-agency-audit-report.html)
 > - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
 > - **Enforce Automated GitHub CI/CD PR Blocking Gates:** → [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate) · [Free GEO & `llms.txt` Studio](https://allengoldon.github.io/llms-txt-geo-tools/)
+> - **Read the 2026 Implementation Playbook:** → [**llms.txt, 14 AI Crawler robots.txt Policies & GEO Agency Audit Checklist**](https://allengoldon.github.io/guides/llms-txt-geo-ai-search-agency-audit-guide.html)
 
 Built with 100% Python standard library networking (no Playwright, no headless browser bloat, no anti-bot bypass) for ultra-low memory usage and fast batch execution.
 
