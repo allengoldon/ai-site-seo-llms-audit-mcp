@@ -1,27 +1,52 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-site-seo-llms-audit-mcp"
 version = "0.1.0"
-description = "Zero-browser AI Site Readiness (llms.txt), Technical SEO, XML Sitemap, TLS & Security Headers Auditor CLI and JSON-RPC 2.0 MCP server."
+description = "Zero-browser AI Site Readiness (llms.txt), 14 AI Crawler robots.txt Policy, Technical SEO, XML Sitemap, TLS & Security Headers Auditor MCP Server."
 readme = "README.md"
 requires-python = ">=3.9"
-authors = [{name = "DevPulse Labs"}]
-keywords = ["mcp", "model-context-protocol", "llms-txt", "seo", "geo", "tls", "apify"]
+license = {text = "MIT"}
+authors = [
+  {name = "DevPulse Labs"}
+]
+keywords = [
+  "llms-txt",
+  "geo",
+  "ai-seo",
+  "technical-seo",
+  "robots-txt",
+  "tls",
+  "security-headers",
+  "mcp",
+  "apify"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP"
+]
 dependencies = []
 
 [project.optional-dependencies]
-apify = ["apify>=2.0.0,<5.0.0"]
+apify = ["apify>=2.0.0,<4.0.0"]
 
 [project.urls]
-Homepage = "https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp"
+Homepage = "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp"
 Repository = "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp"
+Issues = "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp/issues"
+Catalog = "https://apify.com/devpulse_labs"
 
 [project.scripts]
 ai-site-seo-llms-audit-mcp = "src.main:main"
-ai-site-seo-llms-audit-mcp-server = "src.mcp_server:run_mcp_stdio"
 
 [tool.setuptools.packages.find]
 where = ["."]
